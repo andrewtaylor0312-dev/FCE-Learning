@@ -1,0 +1,1653 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FCE Grade A (C1) Mastery Hub — Toàn Diện Cho Điểm 180+ / C1</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {"white": "rgb(var(--fg) / <alpha-value>)", "slate": {"50": "rgb(var(--bg) / <alpha-value>)", "100": "rgb(var(--fg) / <alpha-value>)", "200": "rgb(var(--fg) / <alpha-value>)", "300": "rgb(var(--fg) / <alpha-value>)", "400": "rgb(var(--muted) / <alpha-value>)", "500": "rgb(var(--muted) / <alpha-value>)", "600": "rgb(var(--muted) / <alpha-value>)", "700": "rgb(var(--line) / <alpha-value>)", "800": "rgb(var(--line) / <alpha-value>)", "900": "rgb(var(--card) / <alpha-value>)", "950": "rgb(var(--bg) / <alpha-value>)"}, "indigo": {"300": "rgb(var(--pink) / <alpha-value>)", "400": "rgb(var(--pink) / <alpha-value>)", "500": "#C12589", "600": "#C12589", "700": "#9C1D6F", "950": "rgb(var(--card) / <alpha-value>)"}, "purple": {"300": "rgb(var(--pink) / <alpha-value>)", "400": "rgb(var(--pink) / <alpha-value>)", "500": "#C12589", "600": "#C12589", "700": "#9C1D6F", "950": "rgb(var(--card) / <alpha-value>)"}, "amber": {"300": "rgb(var(--pink) / <alpha-value>)", "400": "rgb(var(--pink) / <alpha-value>)", "500": "#C12589", "600": "#C12589", "700": "#9C1D6F", "950": "rgb(var(--card) / <alpha-value>)"}, "emerald": {"300": "rgb(var(--mint) / <alpha-value>)", "400": "rgb(var(--mint) / <alpha-value>)", "500": "#C12589", "600": "#C12589", "700": "#9C1D6F", "950": "rgb(var(--card) / <alpha-value>)"}, "rose": {"300": "rgb(var(--pink) / <alpha-value>)", "400": "rgb(var(--pink) / <alpha-value>)", "500": "#C12589", "950": "rgb(var(--card) / <alpha-value>)"}},
+        },
+      },
+    };
+  </script>
+  <style>
+    /* 3 màu chủ đạo: xanh #012A23, trắng xương #F9EFD8, magenta #C12589 */
+    :root { --bg: 249 239 216; --card: 253 247 232; --line: 221 210 184; --fg: 1 42 35; --muted: 61 92 83; --pink: 156 29 111; --mint: 14 107 85; }
+    :root.dark { --bg: 1 42 35; --card: 8 58 48; --line: 30 85 73; --fg: 249 239 216; --muted: 185 196 176; --pink: 240 138 200; --mint: 143 214 184; }
+    body { background: rgb(var(--bg)) !important; color: rgb(var(--fg)) !important; }
+    /* Custom scrollbar & subtle visual polish */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: rgb(var(--bg)); }
+    ::-webkit-scrollbar-thumb { background: rgba(193, 37, 137, 0.6); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.7); }
+
+    .cloze-input {
+      display: inline-block;
+      min-width: 7.5rem;
+      padding: 0.15rem 0.5rem;
+      margin: 0 0.15rem;
+      border-radius: 0.5rem;
+      border: 1.5px solid rgba(193, 37, 137, 0.45);
+      background: rgb(var(--card));
+      color: rgb(var(--fg));
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.92rem;
+      font-weight: 500;
+      text-align: center;
+      transition: all 0.18s ease;
+    }
+    .cloze-input:focus {
+      outline: none;
+      border-color: #C12589;
+      box-shadow: 0 0 0 3px rgba(193, 37, 137, 0.25);
+    }
+    .cloze-correct {
+      border-color: rgb(var(--mint)) !important;
+      background: rgb(var(--mint) / 0.15) !important;
+      color: rgb(var(--mint)) !important;
+    }
+    .cloze-wrong {
+      border-color: #C12589 !important;
+      background: rgba(193, 37, 137, 0.15) !important;
+      color: rgb(var(--pink)) !important;
+    }
+    .glass-card {
+      backdrop-filter: blur(12px);
+    }
+    [class*="bg-indigo-6"], [class*="bg-emerald-6"], [class*="bg-amber-6"],
+    [class*="bg-gradient-to-br"] svg { color: #F9EFD8 !important; }
+    [class*="bg-indigo-6"]:hover, [class*="bg-emerald-6"]:hover, [class*="bg-amber-6"]:hover { filter: brightness(1.12); }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen antialiased selection:bg-indigo-500/30 selection:text-indigo-200 transition-colors duration-200">
+  <!-- App Shell -->
+  <div id="app" class="min-h-screen flex flex-col">
+    <!-- Top Header -->
+    <header class="sticky top-0 z-30 border-b border-slate-800/80 bg-slate-950/85 dark:bg-slate-950/85 glass-card">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+        <!-- Brand -->
+        <div class="flex items-center gap-3 min-w-0">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 via-purple-500 to-emerald-500 flex items-center justify-center shadow-lg shadow-indigo-500/25 shrink-0">
+            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+            </svg>
+          </div>
+          <div class="truncate">
+            <div class="flex items-center gap-2">
+              <h1 class="font-bold text-base sm:text-lg tracking-tight truncate">FCE Grade A (C1) Mastery Hub</h1>
+              <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-400 border border-amber-500/30">
+                180+ Score · C1 Level
+              </span>
+            </div>
+            <p class="text-xs text-slate-400 hidden md:block">Open Cloze · Phrasal Verbs · Idioms · C1 Grammar · Writing & AI Coach</p>
+          </div>
+        </div>
+
+        <!-- Right Controls: Target Score, Streak, Theme -->
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <div class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-800 text-xs">
+            <span class="text-slate-400">XP:</span>
+            <span id="header-xp" class="font-mono font-bold text-emerald-400">0</span>
+            <span class="text-slate-600">|</span>
+            <span class="text-slate-400">Đã xong:</span>
+            <span id="header-done" class="font-mono font-bold text-indigo-400">0</span>
+          </div>
+
+          <button id="theme-toggle" type="button" aria-label="Đổi giao diện sáng/tối"
+            class="p-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-300 transition">
+            <svg id="icon-sun" class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+            <svg id="icon-moon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav aria-label="Chuyên mục ôn luyện" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 overflow-x-auto">
+        <div id="nav-tabs" class="flex items-center gap-1.5 py-2 text-xs sm:text-sm font-medium whitespace-nowrap">
+          <button data-tab="dashboard" class="nav-btn px-3.5 py-2 rounded-xl bg-indigo-600 text-white shadow-sm transition">
+            Tổng quan & Lộ trình
+          </button>
+          <button data-tab="open-cloze" class="nav-btn px-3.5 py-2 rounded-xl text-slate-400 hover:text-slate-100 hover:bg-slate-900 transition">
+            Open Cloze (Part 2)
+          </button>
+          <button data-tab="phrasal-verbs" class="nav-btn px-3.5 py-2 rounded-xl text-slate-400 hover:text-slate-100 hover:bg-slate-900 transition">
+            Phrasal Verbs C1
+          </button>
+          <button data-tab="idioms" class="nav-btn px-3.5 py-2 rounded-xl text-slate-400 hover:text-slate-100 hover:bg-slate-900 transition">
+            Idioms & Collocations
+          </button>
+          <button data-tab="grammar-kwt" class="nav-btn px-3.5 py-2 rounded-xl text-slate-400 hover:text-slate-100 hover:bg-slate-900 transition">
+            Ngữ pháp & Key Word (Part 4)
+          </button>
+          <button data-tab="writing-coach" class="nav-btn px-3.5 py-2 rounded-xl text-slate-400 hover:text-slate-100 hover:bg-slate-900 transition">
+            Writing & AI Gia Sư
+          </button>
+          <button data-tab="storage" class="nav-btn px-3.5 py-2 rounded-xl text-slate-400 hover:text-slate-100 hover:bg-slate-900 transition">
+            Lưu trữ dữ liệu
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Toast / Message Banner (replaces alert) -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm pointer-events-none"></div>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-8">
+      <!-- ==================== TAB 1: DASHBOARD ==================== -->
+      <section id="tab-dashboard" class="tab-panel space-y-6">
+        <!-- Hero Banner -->
+        <div class="rounded-2xl p-6 sm:p-8 bg-gradient-to-r from-indigo-950/90 via-slate-900 to-emerald-950/70 border border-indigo-500/25 shadow-xl">
+          <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+            <div class="space-y-2.5 max-w-2xl">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/15 border border-indigo-400/30 text-indigo-300 text-xs font-semibold">
+                Chiến lược đạt FCE Grade A (180–190 điểm Cambridge English Scale)
+              </div>
+              <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
+                Biến nền tảng B2 thành lợi thế <span class="text-emerald-400">C1 (Grade A)</span>
+              </h2>
+              <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+                Để chạm mốc Grade A trong kỳ thi FCE, bạn không chỉ làm đúng mức trung bình mà cần làm chủ các bẫy ngữ pháp cấu trúc cao,
+                cụm động từ sắc thái tinh tế, thành ngữ tự nhiên và viết câu biến đổi chính xác tuyệt đối.
+              </p>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 gap-3 shrink-0">
+              <div class="p-3.5 rounded-xl bg-slate-950/70 border border-slate-800">
+                <div class="text-xs text-slate-400">Mục tiêu điểm</div>
+                <div class="text-xl font-extrabold text-amber-400 font-mono">180+ / 190</div>
+              </div>
+              <div class="p-3.5 rounded-xl bg-slate-950/70 border border-slate-800">
+                <div class="text-xs text-slate-400">Trình độ quy đổi</div>
+                <div class="text-xl font-extrabold text-emerald-400">CEFR C1</div>
+              </div>
+              <div class="p-3.5 rounded-xl bg-slate-950/70 border border-slate-800">
+                <div class="text-xs text-slate-400">Use of English</div>
+                <div class="text-xl font-extrabold text-indigo-400">40% tổng điểm</div>
+              </div>
+              <div class="p-3.5 rounded-xl bg-slate-950/70 border border-slate-800">
+                <div class="text-xs text-slate-400">Bài tập & Kho từ</div>
+                <div id="dash-total-items" class="text-xl font-extrabold text-white font-mono">0</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill Breakdown & Quick Launch -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Card 1: Open Cloze -->
+          <div class="p-5 rounded-2xl bg-slate-900/90 border border-slate-800 flex flex-col justify-between gap-4 hover:border-indigo-500/40 transition">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-semibold uppercase tracking-wider text-indigo-400">Reading & Use of English · Part 2</span>
+                <span id="prog-cloze" class="text-xs font-mono text-slate-400">0/0</span>
+              </div>
+              <h3 class="text-lg font-bold text-white">Open Cloze (Điền 1 từ ngữ pháp/cấu trúc)</h3>
+              <p class="text-sm text-slate-400">Luyện nhận diện relative pronouns, fixed prepositions, conjunctions, comparative structures và auxiliary verbs.</p>
+            </div>
+            <button data-goto="open-cloze" class="goto-btn w-full py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold transition">
+              Luyện Open Cloze ngay
+            </button>
+          </div>
+
+          <!-- Card 2: Phrasal Verbs & Idioms -->
+          <div class="p-5 rounded-2xl bg-slate-900/90 border border-slate-800 flex flex-col justify-between gap-4 hover:border-emerald-500/40 transition">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Lexical Resource C1</span>
+                <span id="prog-lexis" class="text-xs font-mono text-slate-400">0/0</span>
+              </div>
+              <h3 class="text-lg font-bold text-white">Phrasal Verbs & Idioms chuyên sâu</h3>
+              <p class="text-sm text-slate-400">Flashcard tương tác, sắc thái nghĩa, ví dụ chuẩn C1 và mini-quiz kiểm tra phản xạ ngữ cảnh.</p>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <button data-goto="phrasal-verbs" class="goto-btn py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold transition">
+                Phrasal Verbs
+              </button>
+              <button data-goto="idioms" class="goto-btn py-2.5 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-100 text-sm font-semibold transition">
+                Idioms & Colloc.
+              </button>
+            </div>
+          </div>
+
+          <!-- Card 3: Grammar, KWT & Writing AI -->
+          <div class="p-5 rounded-2xl bg-slate-900/90 border border-slate-800 flex flex-col justify-between gap-4 hover:border-amber-500/40 transition md:col-span-2 lg:col-span-1">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-semibold uppercase tracking-wider text-amber-400">Part 4 · Writing · AI Coach</span>
+                <span id="prog-kwt" class="text-xs font-mono text-slate-400">0/0</span>
+              </div>
+              <h3 class="text-lg font-bold text-white">Key Word Transformation & AI Gia Sư</h3>
+              <p class="text-sm text-slate-400">Chuyển đổi câu 2–5 từ chuẩn xác, chấm bài Essay/Review/Report theo tiêu chí Cambridge và tạo đề mới bằng AI.</p>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <button data-goto="grammar-kwt" class="goto-btn py-2.5 px-3 rounded-xl bg-amber-600 hover:bg-amber-500 text-white text-sm font-semibold transition">
+                Key Word (Part 4)
+              </button>
+              <button data-goto="writing-coach" class="goto-btn py-2.5 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-100 text-sm font-semibold transition">
+                AI Gia Sư
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grade A Checklist -->
+        <div class="p-6 rounded-2xl bg-slate-900/80 border border-slate-800 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="text-lg font-bold text-white">Checklist "Chìa Khóa Grade A (C1)"</h3>
+            <span class="text-xs text-slate-400">Nhấp để đánh dấu tiến độ cá nhân</span>
+          </div>
+          <div id="checklist-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 2: OPEN CLOZE ==================== -->
+      <section id="tab-open-cloze" class="tab-panel hidden space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h2 class="text-2xl font-bold text-white">FCE Reading & Use of English — Part 2: Open Cloze</h2>
+            <p class="text-sm text-slate-400">Điền đúng <strong>MỘT</strong> từ thích hợp vào mỗi chỗ trống. Đạt Grade A yêu cầu làm đúng ≥ 85–100% Part 2.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="cloze-ai-generate" type="button"
+              class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold flex items-center gap-2 transition">
+              <span>+ AI Tạo Đề Open Cloze C1</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Passage Selector -->
+        <div id="cloze-passage-tabs" class="flex flex-wrap gap-2"></div>
+
+        <!-- Active Cloze Passage Card -->
+        <div id="cloze-card" class="p-6 sm:p-8 rounded-2xl bg-slate-900 border border-slate-800 space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-4">
+            <div>
+              <span id="cloze-topic-badge" class="text-xs font-semibold px-2.5 py-1 rounded-full bg-indigo-500/15 text-indigo-300"></span>
+              <h3 id="cloze-title" class="text-xl font-bold text-white mt-2"></h3>
+            </div>
+            <div id="cloze-score-badge" class="text-sm font-mono font-semibold text-slate-400"></div>
+          </div>
+
+          <div id="cloze-text-container" class="text-base sm:text-[17px] leading-[2.2] text-slate-200"></div>
+
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <button id="cloze-check-btn" type="button" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold transition">
+              Chấm điểm & Xem giải thích
+            </button>
+            <button id="cloze-reset-btn" type="button" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-medium transition">
+              Làm lại bài này
+            </button>
+          </div>
+
+          <div id="cloze-explanations" class="hidden space-y-2.5 pt-4 border-t border-slate-800"></div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 3: PHRASAL VERBS ==================== -->
+      <section id="tab-phrasal-verbs" class="tab-panel hidden space-y-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <h2 class="text-2xl font-bold text-white">Phrasal Verbs Trình Độ C1 (Dùng Cho Grade A)</h2>
+            <p class="text-sm text-slate-400">Học sắc thái nghĩa, cấu trúc tách/không tách, và luyện điền từ đúng ngữ cảnh.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <input id="pv-search" type="text" placeholder="Tìm phrasal verb hoặc nghĩa..."
+              class="px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-800 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-emerald-500" />
+            <select id="pv-category" class="px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-800 text-sm text-slate-200 focus:outline-none focus:border-emerald-500">
+              <option value="all">Tất cả chủ đề</option>
+              <option value="Work & Argument">Work & Argument</option>
+              <option value="Change & Progress">Change & Progress</option>
+              <option value="Problems & Resolution">Problems & Resolution</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="pv-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+
+        <!-- Phrasal Verb Mini Drill -->
+        <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-bold text-white">Luyện tập Phrasal Verbs ngẫu nhiên</h3>
+            <button id="pv-new-drill" type="button" class="px-3.5 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-emerald-400 transition">
+              Câu hỏi khác
+            </button>
+          </div>
+          <div id="pv-drill-box" class="space-y-3"></div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 4: IDIOMS & COLLOCATIONS ==================== -->
+      <section id="tab-idioms" class="tab-panel hidden space-y-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <h2 class="text-2xl font-bold text-white">Idioms & High-Value Collocations (C1)</h2>
+            <p class="text-sm text-slate-400">Dùng đúng sắc thái trang trọng/bán trang trọng trong Speaking & Writing để bứt phá điểm Lexical Resource.</p>
+          </div>
+          <input id="idiom-search" type="text" placeholder="Tìm idiom hoặc nghĩa tiếng Việt..."
+            class="px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-800 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500" />
+        </div>
+
+        <div id="idiom-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </section>
+
+      <!-- ==================== TAB 5: GRAMMAR & KEY WORD TRANSFORMATION ==================== -->
+      <section id="tab-grammar-kwt" class="tab-panel hidden space-y-6">
+        <div>
+          <h2 class="text-2xl font-bold text-white">Ngữ Pháp C1 & Key Word Transformation (Part 4)</h2>
+          <p class="text-sm text-slate-400">Phần "xương sống" phân loại Grade A: Inversion, Cleft Sentences, Mixed Conditionals, Participle Clauses và Passive Reporting.</p>
+        </div>
+
+        <!-- C1 Grammar Cheat Sheet -->
+        <div id="grammar-cheat-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+
+        <!-- Part 4 Interactive Exercises -->
+        <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h3 class="text-xl font-bold text-white">Bài tập Key Word Transformation (2–5 từ)</h3>
+              <p class="text-xs text-slate-400">Không được thay đổi từ gợi ý (KEY WORD). Viết hoa hoặc thường đều được kiểm tra thông minh.</p>
+            </div>
+            <button id="kwt-ai-generate" type="button"
+              class="px-4 py-2 rounded-xl bg-amber-600 hover:bg-amber-500 text-white text-xs sm:text-sm font-semibold transition">
+              + AI Tạo Thêm Câu Part 4
+            </button>
+          </div>
+          <div id="kwt-list" class="space-y-4"></div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 6: WRITING & AI COACH ==================== -->
+      <section id="tab-writing-coach" class="tab-panel hidden space-y-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Left: Writing Prompt & Editor -->
+          <div class="lg:col-span-7 p-6 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h2 class="text-xl font-bold text-white">FCE Writing Lab (140–190 từ)</h2>
+              <select id="writing-task-select" class="px-3 py-1.5 rounded-xl bg-slate-800 border border-slate-700 text-xs sm:text-sm text-slate-200">
+                <option value="essay">Part 1: Essay — Công nghệ & Năng suất làm việc</option>
+                <option value="review">Part 2: Review — Ứng dụng/Khóa học học ngoại ngữ</option>
+                <option value="report">Part 2: Report — Đề xuất cải thiện thư viện/CLB</option>
+              </select>
+            </div>
+
+            <div id="writing-prompt-box" class="p-4 rounded-xl bg-slate-950/80 border border-slate-800 text-sm text-slate-300 leading-relaxed"></div>
+
+            <textarea id="writing-textarea" rows="10" placeholder="Viết bài của bạn bằng tiếng Anh tại đây (mục tiêu 140–190 từ, dùng từ nối & cấu trúc C1)..."
+              class="w-full p-4 rounded-xl bg-slate-950 border border-slate-800 text-sm text-slate-100 placeholder-slate-600 focus:outline-none focus:border-indigo-500 leading-relaxed"></textarea>
+
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div class="text-xs font-mono">
+                Số từ: <span id="writing-word-count" class="font-bold text-indigo-400">0</span>
+                <span class="text-slate-500">(Chuẩn FCE: 140–190 từ)</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <button id="writing-sample-btn" type="button" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200 transition">
+                  Chèn bài mẫu Band C1
+                </button>
+                <button id="writing-grade-btn" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-xs sm:text-sm font-semibold text-white transition">
+                  AI Chấm Bài Theo Tiêu Chí FCE
+                </button>
+              </div>
+            </div>
+
+            <div id="writing-feedback-box" class="hidden p-4 rounded-xl bg-slate-950 border border-indigo-500/30 text-sm text-slate-200 leading-relaxed whitespace-pre-wrap"></div>
+          </div>
+
+          <!-- Right: Interactive AI FCE Tutor Chat -->
+          <div class="lg:col-span-5 p-6 rounded-2xl bg-slate-900 border border-slate-800 flex flex-col justify-between gap-4 min-h-[480px]">
+            <div class="space-y-1 border-b border-slate-800 pb-3">
+              <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                AI Gia Sư FCE Grade A
+              </h3>
+              <p class="text-xs text-slate-400">Hỏi giải thích ngữ pháp, xin gợi ý paraphrase C1, hoặc nhờ tạo đề luyện tập tức thì.</p>
+            </div>
+
+            <div id="chat-messages" class="flex-1 overflow-y-auto space-y-3 max-h-[360px] pr-1">
+              <div class="p-3.5 rounded-xl bg-slate-800/80 text-sm text-slate-200 leading-relaxed">
+                Chào bạn! Mình là Gia Sư FCE Grade A của bạn. Bạn muốn giải thích cấu trúc nào, nâng cấp một câu B2 lên C1, hay luyện thêm câu hỏi khó?
+              </div>
+            </div>
+
+            <form id="chat-form" class="flex items-center gap-2 pt-2 border-t border-slate-800">
+              <input id="chat-input" type="text" required placeholder="VD: Đổi câu 'I didn't know...' sang đảo ngữ..."
+                class="flex-1 px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-emerald-500" />
+              <button type="submit" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold transition shrink-0">
+                Gửi
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+      <section id="tab-storage" class="tab-panel hidden space-y-6">
+        <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-3">
+          <h2 class="text-lg font-bold">Sao lưu & khôi phục</h2>
+          <p class="text-sm text-slate-400">Dữ liệu tự lưu trong trình duyệt này. Xóa dữ liệu web hoặc đổi máy sẽ mất, nên hãy tải file sao lưu.</p>
+          <p id="storage-info" class="text-sm"></p>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" id="data-export" class="px-4 py-2 rounded-xl bg-slate-800 border border-slate-700 text-sm font-semibold text-white">Tải file sao lưu</button>
+            <label class="px-4 py-2 rounded-xl bg-slate-800 border border-slate-700 text-sm font-semibold text-white cursor-pointer">Khôi phục từ file<input type="file" id="data-import" accept=".json" class="sr-only" /></label>
+            <button type="button" id="data-reset" class="px-4 py-2 rounded-xl bg-slate-800 border border-slate-700 text-sm font-semibold text-white">Xóa toàn bộ dữ liệu</button>
+          </div>
+        </div>
+        <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-3">
+          <h2 class="text-lg font-bold">Sổ từ của tôi</h2>
+          <form id="word-form" class="grid sm:grid-cols-3 gap-2">
+            <input id="word-en" required placeholder="Từ / cụm từ" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-sm" />
+            <input id="word-vi" required placeholder="Nghĩa, ví dụ" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-sm" />
+            <button class="px-4 py-2 rounded-xl bg-slate-800 border border-slate-700 text-sm font-semibold text-white">Lưu từ</button>
+          </form>
+          <ul id="word-list" class="space-y-2 text-sm"></ul>
+        </div>
+        <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-3">
+          <h2 class="text-lg font-bold">Khóa Gemini API (cho tính năng AI)</h2>
+          <p class="text-sm text-slate-400">Lấy khóa tại Google AI Studio. Khóa chỉ lưu trên máy bạn, không nằm trong file sao lưu. Đừng dán khóa vào mã nguồn trên GitHub.</p>
+          <input id="api-key" type="password" autocomplete="off" placeholder="Dán khóa vào đây" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-sm" />
+          <button type="button" id="api-save" class="px-4 py-2 rounded-xl bg-slate-800 border border-slate-700 text-sm font-semibold text-white">Lưu khóa</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. STATE & STORAGE MANAGEMENT
+    // =========================================================================
+    const STORAGE_KEY = "fce_grade_a_hub_state_v1";
+
+    const DEFAULT_STATE = {
+      xp: 0,
+      completedIds: [],
+      checklist: [
+        { id: "chk-1", text: "Nắm chắc 100% bẫy Part 2 (Open Cloze): relative clauses, prepositions, linkers", done: false },
+        { id: "chk-2", text: "Thành thạo Part 4 (Key Word Transformation) với 2–5 từ và giữ nguyên nghĩa", done: false },
+        { id: "chk-3", text: "Dùng tự nhiên ít nhất 15–20 Phrasal Verbs & Idioms chuẩn C1 trong Speaking/Writing", done: false },
+        { id: "chk-4", text: "Đưa Inversion / Cleft sentences / Participle clauses vào Writing để đạt Grade A", done: false },
+        { id: "chk-5", text: "Kiểm soát độ dài Writing chặt chẽ trong khoảng 140–190 từ, đúng tone từng dạng bài", done: false },
+        { id: "chk-6", text: "Luyện phản xạ Speaking Part 3 & 4: đưa ra lập luận, phản biện & nhượng bộ tinh tế", done: false },
+      ],
+    };
+
+    function cleanState(p) {
+      const obj = (v) => (v && typeof v === "object" && !Array.isArray(v) ? v : {});
+      const arr = (v) => (Array.isArray(v) ? v : []);
+      return {
+        xp: Number.isFinite(p?.xp) ? p.xp : 0,
+        completedIds: arr(p?.completedIds).filter((x) => typeof x === "string"),
+        checklist: DEFAULT_STATE.checklist.map((c) => {
+          const old = arr(p?.checklist).find((o) => o?.id === c.id);
+          return { ...c, done: !!old?.done };
+        }),
+        drafts: obj(p?.drafts),
+        inputs: obj(p?.inputs),
+        words: arr(p?.words).filter((w) => w?.en),
+        aiCloze: arr(p?.aiCloze).filter((x) => x?.id && Array.isArray(x.segments)),
+        aiKwt: arr(p?.aiKwt).filter((x) => x?.id && Array.isArray(x.answers)),
+        theme: p?.theme === "light" ? "light" : "dark",
+      };
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return cleanState({});
+        return cleanState(JSON.parse(raw));
+      } catch (err) {
+        return cleanState({});
+      }
+    }
+
+    let appState = loadState();
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      } catch (err) {
+        showToast("Không lưu được dữ liệu trên trình duyệt này.", "warn");
+      }
+      updateHeaderStats();
+    }
+
+    function addXp(amount, uniqueId = null) {
+      if (uniqueId) {
+        if (appState.completedIds.includes(uniqueId)) {
+          saveState();
+          return;
+        }
+        appState.completedIds.push(uniqueId);
+      }
+      appState.xp += amount;
+      saveState();
+    }
+
+    function showToast(message, type = "info") {
+      const container = document.getElementById("toast-container");
+      if (!container) return;
+      const colorMap = {
+        info: "bg-slate-900 border-indigo-500/40 text-slate-100",
+        success: "bg-slate-900 border-emerald-500/50 text-emerald-300",
+        warn: "bg-slate-900 border-amber-500/50 text-amber-300",
+      };
+      const el = document.createElement("div");
+      el.className = `px-4 py-3 rounded-xl border shadow-xl text-sm font-medium transition-all ${colorMap[type] || colorMap.info}`;
+      el.textContent = message;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = "0";
+        setTimeout(() => el.remove(), 250);
+      }, 3200);
+    }
+
+    // =========================================================================
+    // 2. CURRICULUM DATA (OPEN CLOZE, PHRASAL VERBS, IDIOMS, GRAMMAR, KWT)
+    // =========================================================================
+    const OPEN_CLOZE_PASSAGES = [
+      {
+        id: "cloze-1",
+        topic: "Cognitive Science & Attention",
+        title: "Why Deep Focus Is Becoming a Scarce Skill",
+        segments: [
+          "In an era defined by constant notifications, the ability to sustain deep concentration has become far ",
+          { gap: 1, answers: ["more"], hint: "So sánh hơn với 'rare/valuable' phía sau" },
+          " valuable than many people realise. Whenever we switch tasks rapidly, our brains do not simply jump seamlessly from one activity to ",
+          { gap: 2, answers: ["another"], hint: "Từ chỉ 'một cái/việc khác' (số ít)" },
+          "; instead, they leave behind what psychologists call 'attention residue'. Even a brief glance at a message can impair performance ",
+          { gap: 3, answers: ["on"], hint: "Giới từ đi với 'impair performance ___ a task'" },
+          " complex analytical work for minutes afterwards. Those ",
+          { gap: 4, answers: ["who"], hint: "Đại từ quan hệ chỉ người ('Those ___...')" },
+          " wish to reach high levels of mastery must therefore guard their time fiercely. Rather ",
+          { gap: 5, answers: ["than"], hint: "Cụm so sánh lựa chọn 'Rather ___ doing X, do Y'" },
+          " relying on willpower alone, successful learners redesign their environment so ",
+          { gap: 6, answers: ["that"], hint: "Liên từ chỉ mục đích/kết quả 'so ___'" },
+          " distractions are out of reach during peak hours. It is only when we step away from endless scrolling ",
+          { gap: 7, answers: ["that"], hint: "Cấu trúc nhấn mạnh Cleft: 'It is only when ... ___ ...'" },
+          " genuinely original ideas begin to take ",
+          { gap: 8, answers: ["shape", "root"], hint: "Collocation: 'take ___' (hình thành/bén rễ)" },
+          "."
+        ],
+        explanations: {
+          1: "more: 'far more valuable than' — cấu trúc so sánh hơn cấp độ C1 dùng 'far/much/considerably + more + adj'.",
+          2: "another: 'one activity to another' — dùng 'another' cho danh từ đếm được số ít không xác định.",
+          3: "on: 'impair performance on a task' — giới từ chuẩn trong ngữ cảnh hiệu suất làm việc.",
+          4: "who: 'Those who...' — mệnh đề quan hệ xác định chỉ người.",
+          5: "than: 'Rather than + V-ing/noun' — thay vì.",
+          6: "that: 'so that + clause' — để mà / khiến cho.",
+          7: "that: 'It is only when + clause + that + clause' — câu chẻ (cleft sentence) nhấn mạnh điều kiện, cực kỳ ăn điểm Grade A.",
+          8: "shape / root: 'take shape' (thành hình) hoặc 'take root' (bén rễ, hình thành vững chắc)."
+        }
+      },
+      {
+        id: "cloze-2",
+        topic: "Language & Cultural Nuance",
+        title: "The Art of Translating Tone, Not Just Words",
+        segments: [
+          "Anyone who has studied a second language to an advanced level knows that word-for-word translation often falls ",
+          { gap: 1, answers: ["short"], hint: "Collocation: 'fall ___ of expectations/standards'" },
+          " of capturing the original speaker's intent. Idioms and phrasal verbs carry emotional undertones ",
+          { gap: 2, answers: ["which", "that"], hint: "Đại từ quan hệ chỉ vật ('undertones ___...')" },
+          " dictionaries alone cannot always convey without context. Take, for ",
+          { gap: 3, answers: ["instance", "example"], hint: "Cụm từ 'For ___ / For ___'" },
+          ", the difference between sounding polite and sounding overly distant: a single modal verb or hedging phrase can turn a blunt demand ",
+          { gap: 4, answers: ["into"], hint: "Cấu trúc 'turn A ___ B' (biến A thành B)" },
+          " a diplomatic suggestion. Far ",
+          { gap: 5, answers: ["from"], hint: "Cụm từ 'Far ___ being...' (hoàn toàn không phải...)" },
+          " being a mechanical exercise, mastering nuance requires paying close attention ",
+          { gap: 6, answers: ["to"], hint: "Collocation: 'pay attention ___'" },
+          " register, irony and unspoken assumptions. ",
+          { gap: 7, answers: ["No", "Little"], hint: "Đảo ngữ: '___ wonder...' hoặc '___ did they realize...'" },
+          " wonder, then, that candidates who command flexible phrasing stand ",
+          { gap: 8, answers: ["out"], hint: "Phrasal verb: 'stand ___' (nổi bật)" },
+          " in high-stakes exams."
+        ],
+        explanations: {
+          1: "short: 'fall short of' — không đạt được mức/kỳ vọng.",
+          2: "which / that: đại từ quan hệ bổ sung/xác định cho 'undertones'.",
+          3: "instance / example: 'For instance' / 'For example' — ví dụ.",
+          4: "into: 'turn A into B' — chuyển hóa A thành B.",
+          5: "from: 'Far from being...' — trái ngược hoàn toàn với việc...",
+          6: "to: 'pay attention to' — chú ý tới.",
+          7: "No: 'No wonder...' — không có gì lạ khi...",
+          8: "out: 'stand out' — nổi bật, khác biệt tích cực."
+        }
+      }
+    ];
+
+    const PHRASAL_VERBS = [
+      {
+        pv: "bring about",
+        cat: "Change & Progress",
+        meaning: "Gây ra, mang lại (một sự thay đổi/kết quả)",
+        example: " stricter digital privacy laws have brought about noticeable shifts in how companies handle user data.",
+        note: "Rất hay dùng trong Writing Task 1 (Essay) thay cho 'cause change'."
+      },
+      {
+        pv: "gloss over",
+        cat: "Work & Argument",
+        meaning: "Lờ đi, che đậy qua loa (vấn đề/khuyết điểm)",
+        example: "The report glossed over the mounting maintenance costs of the new system.",
+        note: "Tách được hoặc không tách; mang sắc thái phê bình khách quan."
+      },
+      {
+        pv: "follow through",
+        cat: "Work & Argument",
+        meaning: "Làm đến cùng, thực hiện trọn vẹn cam kết/kế hoạch",
+        example: "She proposed an ambitious study schedule, yet struggled to follow through on it during exam week.",
+        note: "Thường đi với 'on + noun/pronoun'."
+      },
+      {
+        pv: "phase out",
+        cat: "Change & Progress",
+        meaning: "Loại bỏ dần theo lộ trình",
+        example: "The city plans to phase out single-use plastics in public institutions by next year.",
+        note: "Trái nghĩa với 'phase in' (áp dụng dần)."
+      },
+      {
+        pv: "iron out",
+        cat: "Problems & Resolution",
+        meaning: "Giải quyết triệt để các chi tiết/trục trặc nhỏ",
+        example: "We still need to iron out a few logistical kinks before launching the trial.",
+        note: "Cụm từ cực tự nhiên trong ngữ cảnh dự án, kế hoạch."
+      },
+      {
+        pv: "fall back on",
+        cat: "Problems & Resolution",
+        meaning: "Dựa vào, dùng tới như phương án dự phòng",
+        example: "When the internet connection dropped, having offline notes gave us something reliable to fall back on.",
+        note: "Không tách; hữu ích cho chủ đề rủi ro & chuẩn bị."
+      },
+      {
+        pv: "boil down to",
+        cat: "Work & Argument",
+        meaning: "Tóm gọn lại là, cốt lõi là",
+        example: "Ultimately, achieving a C1 score boils down to consistent deliberate practice and error analysis.",
+        note: "Rất đắt giá cho câu kết luận đoạn văn."
+      },
+      {
+        pv: "step up",
+        cat: "Change & Progress",
+        meaning: "Đẩy mạnh, tăng cường (nỗ lực, sản xuất, kiểm soát)",
+        example: "Candidates aiming for Grade A need to step up their timed practice in the final month.",
+        note: "Tách được: 'step up efforts' / 'step efforts up'."
+      },
+      {
+        pv: "brush up on",
+        cat: "Change & Progress",
+        meaning: "Ôn lại, trau dồi lại kiến thức/kỹ năng",
+        example: "I spent the weekend brushing up on inversion and cleft sentences before the mock test.",
+        note: "Không tách; rất sát với việc ôn thi."
+      }
+    ];
+
+    const IDIOMS = [
+      {
+        phrase: "a double-edged sword",
+        meaning: "Con dao hai lưỡi (vừa có lợi vừa có hại)",
+        example: "Instant access to AI tools can be a double-edged sword if learners skip foundational thinking.",
+        register: "Semi-formal · Essay / Speaking"
+      },
+      {
+        phrase: "hit the nail on the head",
+        meaning: "Nói trúng phóc, đánh trúng trọng tâm vấn đề",
+        example: "Your analysis of why time management fails under pressure really hits the nail on the head.",
+        register: "Informal / Speaking"
+      },
+      {
+        phrase: "by and large",
+        meaning: "Nhìn chung, xét trên tổng thể",
+        example: "By and large, the new curriculum has improved students' confidence in spontaneous speaking.",
+        register: "Formal / Report & Essay"
+      },
+      {
+        phrase: "at the eleventh hour",
+        meaning: "Vào phút chót, sát giờ G",
+        example: "Cramming grammar at the eleventh hour rarely produces the calm accuracy needed for Grade A.",
+        register: "Neutral / Everyday & Essay"
+      },
+      {
+        phrase: "tip of the iceberg",
+        meaning: "Chỉ là phần nổi của tảng băng chìm",
+        example: "Vocab lists alone are merely the tip of the iceberg; knowing collocations is what counts.",
+        register: "Neutral / Essay & Speaking"
+      },
+      {
+        phrase: "bear in mind",
+        meaning: "Ghi nhớ, cân nhắc kỹ",
+        example: "It is worth bearing in mind that accuracy matters just as much as range in Use of English.",
+        register: "Formal / Report & Essay"
+      }
+    ];
+
+    const GRAMMAR_RULES = [
+      {
+        title: "1. Đảo ngữ (Inversion) sau cụm phủ định/hạn chế",
+        formula: "Not only + aux + S + V ... / Seldom / Rarely / Never before + aux + S + V",
+        example: "Not only does wide reading expand vocabulary, but it also sharpens syntactic intuition."
+      },
+      {
+        title: "2. Câu chẻ nhấn mạnh (Cleft Sentences)",
+        formula: "It is/was + [thành phần nhấn mạnh] + that/who ... | What + S + V + is/was + ...",
+        example: "What distinguishes a Grade A script is precise word choice rather than overly complex words."
+      },
+      {
+        title: "3. Câu điều kiện hỗn hợp (Mixed Conditionals)",
+        formula: "If + Past Perfect, would/could + V1 (quá khứ ảnh hưởng hiện tại) & ngược lại",
+        example: "Had she reviewed her mistakes earlier, she would be feeling far more confident now."
+      },
+      {
+        title: "4. Mệnh đề phân từ (Participle Clauses)",
+        formula: "Having + V3/ed, S + V ... (hành động hoàn tất trước đó) / V-ing..., S + V ...",
+        example: "Having analysed ten past papers, mark noticed recurring traps in Part 4 transformations."
+      }
+    ];
+
+    const KWT_EXERCISES = [
+      {
+        id: "kwt-1",
+        before: "I didn't realise how demanding the exam would be until I sat the mock test.",
+        keyword: "ONLY",
+        afterStart: "It was",
+        afterEnd: "how demanding the exam would be.",
+        answers: ["only when i sat the mock test that i realised", "only after sitting the mock test that i realised"],
+        explanation: "Cấu trúc Cleft với 'only when/after': 'It was only when I sat the mock test that I realised...'."
+      },
+      {
+        id: "kwt-2",
+        before: "People say that bilingualism delays cognitive decline in later life.",
+        keyword: "SAID",
+        afterStart: "Bilingualism",
+        afterEnd: "cognitive decline in later life.",
+        answers: ["is said to delay"],
+        explanation: "Passive reporting verb: 'Subject + is/are said + to + V1' ('delays' -> 'to delay')."
+      },
+      {
+        id: "kwt-3",
+        before: "She is fluent in Spanish because she lived in Madrid for five years.",
+        keyword: "WOULD",
+        afterStart: "If she hadn't lived in Madrid for five years, she",
+        afterEnd: "fluent in Spanish.",
+        answers: ["wouldn't be", "would not be"],
+        explanation: "Mixed conditional (quá khứ giả định -> kết quả hiện tại): 'wouldn't be fluent'."
+      },
+      {
+        id: "kwt-4",
+        before: "He immediately regretted sending such a hasty reply.",
+        keyword: "WISH",
+        afterStart: "He",
+        afterEnd: "such a hasty reply.",
+        answers: ["wished he hadn't sent", "wished he had not sent"],
+        explanation: "Hối tiếc ở quá khứ: 'wish + S + had (not) + V3/ed' ('wished he hadn't sent')."
+      }
+    ];
+
+    const WRITING_PROMPTS = {
+      essay: {
+        title: "Part 1: Essay (140–190 words)",
+        body: "In your English class you have been talking about artificial intelligence and productivity. Now, your English teacher has asked you to write an essay. Write an essay using ALL the notes and give reasons for your point of view:\n\"AI tools are essential for modern students and professionals.\" Do you agree?\nNotes — Write about: 1. speed & efficiency, 2. critical thinking, 3. [your own idea]."
+      },
+      review: {
+        title: "Part 2: Review (140–190 words)",
+        body: "You recently used a new English learning app or website. Write a review for an online student magazine explaining what the platform offers, who it is best suited for, and whether you would recommend it to others preparing for exams."
+      },
+      report: {
+        title: "Part 2: Report (140–190 words)",
+        body: "The director of your language centre wants to improve the self-study resources available to students. Write a report outlining current shortcomings and recommending practical improvements."
+      }
+    };
+
+    const WRITING_SAMPLES = {
+      essay: "While artificial intelligence has undeniably transformed modern workflows, whether it is truly essential for long-term mastery remains a subject of debate.\n\nFirst and foremost, AI tools markedly boost speed and efficiency. By automating routine summaries and brainstorming outlines, they allow learners to allocate more time to higher-level revision. Nevertheless, relying on automated answers without scrutiny can undermine critical thinking; if students accept generated text uncritically, their analytical independence may gradually erode.\n\nEqually important is academic integrity and originality. Examiners reward authentic voice and accurate control of language, neither of which can be outsourced entirely to software.\n\nAll things considered, AI is best treated as a supportive assistant rather than a crutch. Provided learners maintain intellectual discipline, it can accelerate progress—yet genuine competence still depends on consistent personal effort.",
+      review: "If you are aiming for an upper-intermediate or advanced English exam, finding resources that explain subtle nuances is vital. Recently, I tried LexiCraft, an interactive web platform focused on cloze passages, phrasal verbs, and sentence transformation.\n\nWhat sets the platform apart is its immediate, context-rich feedback. Rather than simply marking an answer wrong, it highlights collocation patterns and explains why a tempting distractor fails. The timed practice sets also mirror exam pressure effectively.\n\nThe site is particularly well suited to self-motivated learners who want structured daily practice. While a few advanced idiomatic drills could include even more spoken examples, the clarity of the explanations makes the experience engaging.\n\nOverall, I wholeheartedly recommend it to anyone determined to sharpen their accuracy and build genuine confidence before test day.",
+      report: "Introduction\nThis report evaluates the current self-study facilities at our language centre and suggests practical measures to enhance student outcomes.\n\nCurrent Shortcomings\nAlthough the reading room is quiet, many practice materials are outdated and lack answer rationales. Furthermore, students have limited opportunities to receive targeted feedback on sentence transformation and structured writing outside class hours.\n\nRecommended Improvements\nFirst, the centre should refresh its digital and print bank with modern exam-style tasks accompanied by clear explanations. Second, introducing weekly focused clinics on common grammar pitfalls would address recurring weaknesses far more effectively than generic worksheets.\n\nConclusion\nUpdating our study materials and offering targeted error-review sessions would require modest investment while delivering substantial gains in student performance."
+    };
+
+    // =========================================================================
+    // 3. GEMINI API INTEGRATION (WITH EXPONENTIAL BACKOFF)
+    // =========================================================================
+    async function callGeminiText(prompt, systemInstruction = "") {
+      const apiKey = localStorage.getItem("fce_gemini_key") || "";
+      if (!apiKey) {
+        showToast("Hãy nhập khóa Gemini API ở mục Lưu trữ dữ liệu.", "warn");
+        throw new Error("Missing API key");
+      }
+      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key=${apiKey}`;
+
+      const payload = {
+        contents: [{ parts: [{ text: prompt }] }],
+      };
+      if (systemInstruction) {
+        payload.systemInstruction = { parts: [{ text: systemInstruction }] };
+      }
+
+      const maxRetries = 3;
+      let delayMs = 1000;
+
+      for (let attempt = 0; attempt <= maxRetries; attempt++) {
+        try {
+          const response = await fetch(apiUrl, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload),
+          });
+          if (!response.ok) {
+            if (attempt < maxRetries && (response.status === 429 || response.status >= 500)) {
+              await new Promise((r) => setTimeout(r, delayMs));
+              delayMs *= 2;
+              continue;
+            }
+            throw new Error(`HTTP ${response.status}`);
+          }
+          const data = await response.json();
+          const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+          if (!text) throw new Error("Empty response");
+          return text;
+        } catch (err) {
+          if (attempt < maxRetries && !/HTTP 4(?!29)/.test(err.message)) {
+            await new Promise((r) => setTimeout(r, delayMs));
+            delayMs *= 2;
+          } else {
+            throw err;
+          }
+        }
+      }
+    }
+
+    // =========================================================================
+    // 4. UI RENDERING & INTERACTIONS
+    // =========================================================================
+    function updateHeaderStats() {
+      const xpEl = document.getElementById("header-xp");
+      const doneEl = document.getElementById("header-done");
+      const totalItemsEl = document.getElementById("dash-total-items");
+      if (xpEl) xpEl.textContent = String(appState.xp);
+      if (doneEl) doneEl.textContent = String(appState.completedIds.length);
+
+      const totalExercises =
+        OPEN_CLOZE_PASSAGES.length + PHRASAL_VERBS.length + IDIOMS.length + KWT_EXERCISES.length;
+      if (totalItemsEl) totalItemsEl.textContent = String(totalExercises);
+
+      const progCloze = document.getElementById("prog-cloze");
+      const progLexis = document.getElementById("prog-lexis");
+      const progKwt = document.getElementById("prog-kwt");
+
+      const doneCloze = OPEN_CLOZE_PASSAGES.filter((p) => appState.completedIds.includes(`cloze-${p.id}`)).length;
+      const doneLexis = appState.completedIds.filter((id) => id.startsWith("pv-") || id.startsWith("idiom-")).length;
+      const doneKwt = KWT_EXERCISES.filter((k) => appState.completedIds.includes(`kwt-${k.id}`)).length;
+
+      if (progCloze) progCloze.textContent = `${doneCloze}/${OPEN_CLOZE_PASSAGES.length}`;
+      if (progLexis) progLexis.textContent = `${doneLexis}`;
+      if (progKwt) progKwt.textContent = `${doneKwt}/${KWT_EXERCISES.length}`;
+    }
+
+    function switchTab(tabName) {
+      document.querySelectorAll(".tab-panel").forEach((panel) => {
+        panel.classList.toggle("hidden", panel.id !== `tab-${tabName}`);
+      });
+      document.querySelectorAll(".nav-btn").forEach((btn) => {
+        const active = btn.dataset.tab === tabName;
+        btn.className = active
+          ? "nav-btn px-3.5 py-2 rounded-xl bg-indigo-600 text-white shadow-sm transition"
+          : "nav-btn px-3.5 py-2 rounded-xl text-slate-400 hover:text-slate-100 hover:bg-slate-900 transition";
+      });
+    }
+
+    // --- Dashboard Checklist ---
+    function renderChecklist() {
+      const container = document.getElementById("checklist-grid");
+      if (!container) return;
+      container.innerHTML = "";
+      appState.checklist.forEach((item) => {
+        const row = document.createElement("button");
+        row.type = "button";
+        row.className = `w-full text-left p-3.5 rounded-xl border flex items-start gap-3 transition ${
+          item.done
+            ? "bg-emerald-950/30 border-emerald-500/30 text-slate-300"
+            : "bg-slate-950/60 border-slate-800 text-slate-200 hover:border-slate-700"
+        }`;
+        row.innerHTML = `
+          <span class="mt-0.5 w-5 h-5 rounded-md flex items-center justify-center border shrink-0 ${
+            item.done ? "bg-emerald-500 border-emerald-500 text-slate-950 font-bold" : "border-slate-600"
+          }">${item.done ? "✓" : ""}</span>
+          <span class="text-sm leading-snug ${item.done ? "line-through text-slate-400" : ""}">${item.text}</span>
+        `;
+        row.addEventListener("click", () => {
+          item.done = !item.done;
+          if (item.done) addXp(10, item.id);
+          saveState();
+          renderChecklist();
+        });
+        container.appendChild(row);
+      });
+    }
+
+    // --- Open Cloze ---
+    let activeClozeId = OPEN_CLOZE_PASSAGES[0].id;
+
+    function renderClozeTabs() {
+      const tabsWrap = document.getElementById("cloze-passage-tabs");
+      if (!tabsWrap) return;
+      tabsWrap.innerHTML = "";
+      OPEN_CLOZE_PASSAGES.forEach((p, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        const isSelected = p.id === activeClozeId;
+        btn.className = `px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition ${
+          isSelected
+            ? "bg-indigo-600 border-indigo-500 text-white"
+            : "bg-slate-900 border-slate-800 text-slate-300 hover:border-slate-700"
+        }`;
+        btn.textContent = `Bài ${idx + 1}: ${p.topic}`;
+        btn.addEventListener("click", () => {
+          activeClozeId = p.id;
+          renderClozeTabs();
+          renderActiveCloze();
+        });
+        tabsWrap.appendChild(btn);
+      });
+    }
+
+    function renderActiveCloze() {
+      const passage = OPEN_CLOZE_PASSAGES.find((p) => p.id === activeClozeId) || OPEN_CLOZE_PASSAGES[0];
+      document.getElementById("cloze-topic-badge").textContent = passage.topic;
+      document.getElementById("cloze-title").textContent = passage.title;
+      document.getElementById("cloze-score-badge").textContent = "";
+      const expBox = document.getElementById("cloze-explanations");
+      expBox.classList.add("hidden");
+      expBox.innerHTML = "";
+
+      const container = document.getElementById("cloze-text-container");
+      container.innerHTML = "";
+
+      passage.segments.forEach((seg) => {
+        if (typeof seg === "string") {
+          container.appendChild(document.createTextNode(seg));
+        } else {
+          const input = document.createElement("input");
+          input.type = "text";
+          input.className = "cloze-input";
+          input.dataset.gap = String(seg.gap);
+          input.placeholder = `(${seg.gap})`;
+          input.title = seg.hint || "";
+          input.setAttribute("aria-label", `Chỗ trống số ${seg.gap}`);
+          container.appendChild(input);
+        }
+      });
+    }
+
+    function checkActiveCloze() {
+      const passage = OPEN_CLOZE_PASSAGES.find((p) => p.id === activeClozeId) || OPEN_CLOZE_PASSAGES[0];
+      const inputs = document.querySelectorAll("#cloze-text-container .cloze-input");
+      let correctCount = 0;
+      let totalGaps = 0;
+
+      const expBox = document.getElementById("cloze-explanations");
+      expBox.innerHTML = `<div class="text-sm font-bold text-indigo-300">Giải thích chi tiết từng chỗ trống:</div>`;
+
+      passage.segments.forEach((seg) => {
+        if (typeof seg === "object" && seg.gap) {
+          totalGaps++;
+          const input = Array.from(inputs).find((el) => Number(el.dataset.gap) === seg.gap);
+          const userVal = (input?.value || "").trim().toLowerCase();
+          const accepted = seg.answers.map((a) => a.toLowerCase());
+          const isRight = accepted.includes(userVal);
+
+          if (input) {
+            input.classList.remove("cloze-correct", "cloze-wrong");
+            input.classList.add(isRight ? "cloze-correct" : "cloze-wrong");
+          }
+          if (isRight) correctCount++;
+
+          const item = document.createElement("div");
+          item.className = "p-3 rounded-xl bg-slate-950/70 border border-slate-800 text-xs sm:text-sm";
+          item.innerHTML = `
+            <span class="font-mono font-bold ${isRight ? "text-emerald-400" : "text-rose-400"}">
+              (${seg.gap}) ${isRight ? "Đúng" : "Đáp án: " + seg.answers.join(" / ")}
+            </span>
+            <span class="text-slate-300 ml-2">${passage.explanations[seg.gap] || ""}</span>
+          `;
+          expBox.appendChild(item);
+        }
+      });
+
+      expBox.classList.remove("hidden");
+      const scoreBadge = document.getElementById("cloze-score-badge");
+      scoreBadge.textContent = `Kết quả: ${correctCount}/${totalGaps}`;
+      scoreBadge.className = `text-sm font-mono font-bold ${
+        correctCount === totalGaps ? "text-emerald-400" : "text-amber-400"
+      }`;
+
+      if (correctCount >= Math.ceil(totalGaps * 0.75)) {
+        addXp(25, `cloze-${passage.id}`);
+        showToast(`Tuyệt vời! Bạn đạt ${correctCount}/${totalGaps} ở bài Open Cloze.`, "success");
+      } else {
+        showToast(`Bạn đạt ${correctCount}/${totalGaps}. Xem giải thích để rút kinh nghiệm nhé!`, "warn");
+      }
+    }
+
+    async function generateAiOpenCloze() {
+      const btn = document.getElementById("cloze-ai-generate");
+      if (!btn) return;
+      const oldText = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = "Đang tạo đề C1...";
+
+      try {
+        const prompt = `Create 1 Cambridge FCE Part 2 (Open Cloze) passage at C1/Grade A level (about 120 words, 6 gaps) on a fresh topic like urban sustainability or behavioural economics.
+Return ONLY valid JSON with this exact structure:
+{
+  "topic": "Topic name",
+  "title": "Short title",
+  "segments": ["Text before ", {"gap": 1, "answers": ["word1"], "hint": "short vi hint"}, " text after..."],
+  "explanations": {"1": "Vietnamese explanation of why this word fits."}
+}`;
+        const raw = await callGeminiText(prompt, "You are a Cambridge English exam item writer. Output pure JSON only.");
+        const cleaned = raw.replace(/```json|```/g, "").trim();
+        const parsed = JSON.parse(cleaned);
+        if (parsed && Array.isArray(parsed.segments) && parsed.title) {
+          const newId = `cloze-ai-${Date.now()}`;
+          appState.aiCloze.push(JSON.parse(esc(JSON.stringify({ id: newId, topic: parsed.topic || "AI C1 Practice", title: parsed.title, segments: parsed.segments, explanations: parsed.explanations || {} }))));
+          saveState();
+          OPEN_CLOZE_PASSAGES.push({
+            id: newId,
+            topic: parsed.topic || "AI C1 Practice",
+            title: parsed.title,
+            segments: parsed.segments,
+            explanations: parsed.explanations || {},
+          });
+          activeClozeId = newId;
+          renderClozeTabs();
+          renderActiveCloze();
+          showToast("Đã tạo đề Open Cloze C1 mới thành công!", "success");
+        } else {
+          throw new Error("Invalid JSON fields");
+        }
+      } catch (err) {
+        showToast("Không thể tạo đề AI lúc này. Bạn hãy thử lại hoặc luyện các bài sẵn có.", "warn");
+      } finally {
+        btn.disabled = false;
+        btn.textContent = oldText;
+      }
+    }
+
+    // --- Phrasal Verbs ---
+    function renderPhrasalVerbs() {
+      const grid = document.getElementById("pv-grid");
+      const query = (document.getElementById("pv-search")?.value || "").trim().toLowerCase();
+      const cat = document.getElementById("pv-category")?.value || "all";
+      if (!grid) return;
+
+      const filtered = PHRASAL_VERBS.filter((item) => {
+        const matchCat = cat === "all" || item.cat === cat;
+        const matchQuery =
+          !query ||
+          item.pv.toLowerCase().includes(query) ||
+          item.meaning.toLowerCase().includes(query) ||
+          item.example.toLowerCase().includes(query);
+        return matchCat && matchQuery;
+      });
+
+      grid.innerHTML = "";
+      filtered.forEach((item, idx) => {
+        const card = document.createElement("div");
+        card.className = "p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-2.5 hover:border-emerald-500/40 transition";
+        card.innerHTML = `
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-mono text-base font-bold text-emerald-400">${item.pv}</span>
+            <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300">${item.cat}</span>
+          </div>
+          <p class="text-sm font-semibold text-white">${item.meaning}</p>
+          <p class="text-xs text-slate-300 italic leading-relaxed">"${item.example}"</p>
+          <p class="text-xs text-slate-400 pt-1 border-t border-slate-800/80">${item.note}</p>
+        `;
+        card.addEventListener("click", () => {
+          addXp(5, `pv-${item.pv}`);
+          showToast(`Đã ghi nhớ "${item.pv}" (+5 XP)`, "info");
+        });
+        grid.appendChild(card);
+      });
+    }
+
+    function renderPvDrill() {
+      const box = document.getElementById("pv-drill-box");
+      if (!box) return;
+      const target = PHRASAL_VERBS[Math.floor(Math.random() * PHRASAL_VERBS.length)];
+      const choices = [target.pv];
+      while (choices.length < 3 && choices.length < PHRASAL_VERBS.length) {
+        const rand = PHRASAL_VERBS[Math.floor(Math.random() * PHRASAL_VERBS.length)].pv;
+        if (!choices.includes(rand)) choices.push(rand);
+      }
+      choices.sort(() => Math.random() - 0.5);
+
+      // Mask target phrasal verb in example if present, else show meaning prompt
+      const maskedExample = target.example.toLowerCase().includes(target.pv.toLowerCase())
+        ? target.example.replace(new RegExp(target.pv, "i"), "_____")
+        : `Chọn cụm động từ phù hợp với nghĩa: "${target.meaning}"`;
+
+      box.innerHTML = `
+        <p class="text-sm sm:text-base text-slate-200 leading-relaxed">${maskedExample}</p>
+        <p class="text-xs text-slate-400">Gợi ý nghĩa: ${target.meaning}</p>
+        <div class="flex flex-wrap gap-2 pt-1">
+          ${choices
+            .map(
+              (c) => `<button type="button" data-choice="${c}" class="pv-choice-btn px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-sm font-mono font-semibold text-white transition">${c}</button>`
+            )
+            .join("")}
+        </div>
+        <div id="pv-drill-result" class="text-xs sm:text-sm font-medium pt-1"></div>
+      `;
+
+      box.querySelectorAll(".pv-choice-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const chosen = btn.dataset.choice;
+          const resEl = document.getElementById("pv-drill-result");
+          if (chosen === target.pv) {
+            resEl.className = "text-xs sm:text-sm font-semibold text-emerald-400 pt-1";
+            resEl.textContent = `Chính xác! "${target.pv}" — ${target.note}`;
+            addXp(10, `drill-${target.pv}`);
+          } else {
+            resEl.className = "text-xs sm:text-sm font-semibold text-rose-400 pt-1";
+            resEl.textContent = `Chưa đúng. Đáp án chuẩn là "${target.pv}".`;
+          }
+        });
+      });
+    }
+
+    // --- Idioms ---
+    function renderIdioms() {
+      const grid = document.getElementById("idiom-grid");
+      const query = (document.getElementById("idiom-search")?.value || "").trim().toLowerCase();
+      if (!grid) return;
+
+      const list = IDIOMS.filter(
+        (i) =>
+          !query ||
+          i.phrase.toLowerCase().includes(query) ||
+          i.meaning.toLowerCase().includes(query) ||
+          i.example.toLowerCase().includes(query)
+      );
+
+      grid.innerHTML = "";
+      list.forEach((item) => {
+        const card = document.createElement("div");
+        card.className = "p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-2 hover:border-indigo-500/40 transition";
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="text-base font-bold text-indigo-300 font-mono">${item.phrase}</h3>
+            <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-indigo-500/15 text-indigo-300">${item.register}</span>
+          </div>
+          <p class="text-sm font-semibold text-white">${item.meaning}</p>
+          <p class="text-xs sm:text-sm text-slate-300 italic leading-relaxed">"${item.example}"</p>
+        `;
+        card.addEventListener("click", () => {
+          addXp(5, `idiom-${item.phrase}`);
+          showToast(`Đã lưu idiom "${item.phrase}" (+5 XP)`, "info");
+        });
+        grid.appendChild(card);
+      });
+    }
+
+    // --- Grammar & Key Word Transformation ---
+    function renderGrammarCheatSheet() {
+      const grid = document.getElementById("grammar-cheat-grid");
+      if (!grid) return;
+      grid.innerHTML = "";
+      GRAMMAR_RULES.forEach((rule) => {
+        const card = document.createElement("div");
+        card.className = "p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-2";
+        card.innerHTML = `
+          <h3 class="text-base font-bold text-amber-300">${rule.title}</h3>
+          <div class="p-2.5 rounded-lg bg-slate-950 border border-slate-800 font-mono text-xs text-indigo-300">${rule.formula}</div>
+          <p class="text-xs sm:text-sm text-slate-300 italic">"${rule.example}"</p>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function normalizeAnswer(str) {
+      return (str || "")
+        .toLowerCase()
+        .replace(/[’']/g, "'")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+
+    function renderKwtList() {
+      const container = document.getElementById("kwt-list");
+      if (!container) return;
+      container.innerHTML = "";
+
+      KWT_EXERCISES.forEach((ex, index) => {
+        const wrap = document.createElement("div");
+        wrap.className = "p-4 sm:p-5 rounded-2xl bg-slate-950/75 border border-slate-800 space-y-3";
+        wrap.innerHTML = `
+          <div class="text-xs font-mono text-slate-400">Câu ${index + 1} · Từ khóa: <span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 font-bold">${ex.keyword}</span></div>
+          <p class="text-sm sm:text-base text-slate-200 font-medium">${ex.before}</p>
+          <div class="flex flex-wrap items-center gap-2 text-sm text-slate-200">
+            <span>${ex.afterStart}</span>
+            <input type="text" data-kwt-id="${ex.id}" placeholder="Điền 2–5 từ..."
+              class="kwt-input px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-700 font-mono text-sm text-white focus:outline-none focus:border-amber-500 min-w-[14rem]" />
+            <span>${ex.afterEnd}</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <button type="button" data-check-kwt="${ex.id}" class="kwt-check-btn px-3.5 py-1.5 rounded-xl bg-amber-600 hover:bg-amber-500 text-white text-xs font-semibold transition">
+              Kiểm tra
+            </button>
+            <span id="kwt-fb-${ex.id}" class="text-xs sm:text-sm font-medium"></span>
+          </div>
+        `;
+        container.appendChild(wrap);
+      });
+
+      container.querySelectorAll(".kwt-check-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const id = btn.dataset.checkKwt;
+          const ex = KWT_EXERCISES.find((item) => item.id === id);
+          const input = container.querySelector(`input[data-kwt-id="${id}"]`);
+          const fb = document.getElementById(`kwt-fb-${id}`);
+          if (!ex || !input || !fb) return;
+
+          const userNorm = normalizeAnswer(input.value);
+          const isMatch = ex.answers.some((ans) => normalizeAnswer(ans) === userNorm);
+
+          if (isMatch) {
+            input.className =
+              "kwt-input px-3 py-1.5 rounded-xl bg-emerald-950/40 border border-emerald-500 font-mono text-sm text-emerald-300 min-w-[14rem]";
+            fb.className = "text-xs sm:text-sm font-semibold text-emerald-400";
+            fb.textContent = `Chính xác! ${ex.explanation}`;
+            addXp(15, `kwt-${ex.id}`);
+          } else {
+            input.className =
+              "kwt-input px-3 py-1.5 rounded-xl bg-rose-950/40 border border-rose-500 font-mono text-sm text-rose-300 min-w-[14rem]";
+            fb.className = "text-xs sm:text-sm font-medium text-rose-300";
+            fb.textContent = `Gợi ý đáp án: "${ex.answers[0]}" — ${ex.explanation}`;
+          }
+        });
+      });
+    }
+
+    async function generateAiKwt() {
+      const btn = document.getElementById("kwt-ai-generate");
+      if (!btn) return;
+      const oldText = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = "Đang tạo câu Part 4...";
+
+      try {
+        const prompt = `Create 2 Cambridge FCE Part 4 (Key Word Transformation) items testing C1 grammar (inversion, clefts, conditionals, or participle clauses). Each must use 2-5 words.
+Return ONLY a JSON array:
+[
+  {
+    "before": "Original sentence",
+    "keyword": "WORD",
+    "afterStart": "Start of transformed sentence",
+    "afterEnd": "End of transformed sentence",
+    "answers": ["exact 2-5 word answer"],
+    "explanation": "Short Vietnamese grammar note"
+  }
+]`;
+        const raw = await callGeminiText(prompt, "You are a Cambridge FCE examiner. Return valid JSON array only.");
+        const cleaned = raw.replace(/```json|```/g, "").trim();
+        const arr = JSON.parse(cleaned);
+        if (Array.isArray(arr) && arr.length) {
+          arr.forEach((item, i) => {
+            if (item.before && item.keyword && Array.isArray(item.answers) && item.answers.length) {
+              KWT_EXERCISES.push({
+                id: `kwt-ai-${Date.now()}-${i}`,
+                before: item.before,
+                keyword: item.keyword,
+                afterStart: item.afterStart || "",
+                afterEnd: item.afterEnd || "",
+                answers: item.answers,
+                explanation: item.explanation || "",
+              });
+            }
+          });
+          appState.aiKwt = KWT_EXERCISES.filter((k) => k.id.startsWith("kwt-ai-")).map((k) => JSON.parse(esc(JSON.stringify(k))));
+          saveState();
+          renderKwtList();
+          showToast("Đã thêm câu hỏi Key Word Transformation mới!", "success");
+        } else {
+          throw new Error("Invalid KWT format");
+        }
+      } catch (err) {
+        showToast("Không thể tạo câu Part 4 AI lúc này. Hãy thử lại sau.", "warn");
+      } finally {
+        btn.disabled = false;
+        btn.textContent = oldText;
+      }
+    }
+
+    // --- Writing & AI Tutor ---
+    function syncWritingPrompt() {
+      const sel = document.getElementById("writing-task-select")?.value || "essay";
+      const box = document.getElementById("writing-prompt-box");
+      const info = WRITING_PROMPTS[sel];
+      if (box && info) {
+        box.innerHTML = `<div class="font-bold text-indigo-300 mb-1">${info.title}</div><div class="whitespace-pre-line">${info.body}</div>`;
+      }
+    }
+
+    function updateWordCount() {
+      const text = (document.getElementById("writing-textarea")?.value || "").trim();
+      const countEl = document.getElementById("writing-word-count");
+      const words = text ? text.split(/\s+/).length : 0;
+      if (countEl) {
+        countEl.textContent = String(words);
+        countEl.className =
+          words >= 140 && words <= 190
+            ? "font-bold text-emerald-400"
+            : "font-bold text-amber-400";
+      }
+    }
+
+    async function gradeWritingWithAi() {
+      const textarea = document.getElementById("writing-textarea");
+      const feedbackBox = document.getElementById("writing-feedback-box");
+      const btn = document.getElementById("writing-grade-btn");
+      if (!textarea || !feedbackBox || !btn) return;
+
+      const essayText = textarea.value.trim();
+      if (essayText.length < 30) {
+        showToast("Hãy viết ít nhất vài câu trước khi nhờ AI chấm bài nhé!", "warn");
+        return;
+      }
+
+      const taskKey = document.getElementById("writing-task-select")?.value || "essay";
+      const promptInfo = WRITING_PROMPTS[taskKey]?.body || "";
+
+      btn.disabled = true;
+      const oldLabel = btn.textContent;
+      btn.textContent = "Đang chấm bài...";
+
+      try {
+        const prompt = `Evaluate this Cambridge B2 First (FCE) writing response aiming for Grade A (180+ / C1).
+Task Prompt:
+${promptInfo}
+
+Student Response:
+"""
+${essayText}
+"""
+
+Provide structured feedback in Vietnamese (with English examples):
+1. Ước lượng điểm Cambridge Scale & khả năng đạt Grade A (C1).
+2. Nhận xét 4 tiêu chí: Content, Communicative Achievement, Organisation, Language.
+3. 2–3 câu sửa nâng cấp lên trình độ C1 rõ ràng nhất.`;
+
+        const result = await callGeminiText(
+          prompt,
+          "You are an experienced Cambridge English examiner assessing FCE scripts for Grade A / C1 readiness."
+        );
+        feedbackBox.textContent = result;
+        feedbackBox.classList.remove("hidden");
+        addXp(20, `writing-${taskKey}`);
+        showToast("Đã chấm bài xong (+20 XP)!", "success");
+      } catch (err) {
+        feedbackBox.textContent =
+          "Hiện chưa kết nối được dịch vụ AI để chấm bài tự động. Mẹo nhanh: hãy kiểm tra độ dài 140–190 từ, đảm bảo trả lời đủ các ý trong đề, và dùng ít nhất 1 cấu trúc C1 (như 'Not only...', 'What ... is ...', hoặc mệnh đề phân từ).";
+        feedbackBox.classList.remove("hidden");
+        showToast("Không thể kết nối AI lúc này, hiển thị gợi ý tự chấm.", "warn");
+      } finally {
+        btn.disabled = false;
+        btn.textContent = oldLabel;
+      }
+    }
+
+    function appendChatMessage(role, text) {
+      const box = document.getElementById("chat-messages");
+      if (!box) return;
+      const bubble = document.createElement("div");
+      bubble.className =
+        role === "user"
+          ? "p-3.5 rounded-xl bg-indigo-600 text-white text-sm ml-6 leading-relaxed"
+          : "p-3.5 rounded-xl bg-slate-800/90 text-slate-200 text-sm mr-4 leading-relaxed whitespace-pre-wrap";
+      bubble.textContent = text;
+      box.appendChild(bubble);
+      box.scrollTop = box.scrollHeight;
+    }
+
+    // =========================================================================
+    // 5. THEME & EVENT LISTENERS
+    // =========================================================================
+    function initThemeToggle() {
+      const btn = document.getElementById("theme-toggle");
+      const sun = document.getElementById("icon-sun");
+      const moon = document.getElementById("icon-moon");
+      if (!btn) return;
+
+      const syncIcons = () => {
+        const isDark = document.documentElement.classList.contains("dark");
+        if (sun) sun.classList.toggle("hidden", !isDark);
+        if (moon) moon.classList.toggle("hidden", isDark);
+        document.body.className = isDark
+          ? "bg-slate-950 text-slate-100 min-h-screen antialiased selection:bg-indigo-500/30 selection:text-indigo-200 transition-colors duration-200"
+          : "bg-slate-50 text-slate-900 min-h-screen antialiased selection:bg-indigo-500/20 selection:text-indigo-900 transition-colors duration-200";
+      };
+
+      document.documentElement.classList.toggle("dark", appState.theme !== "light");
+      syncIcons();
+      btn.addEventListener("click", () => {
+        document.documentElement.classList.toggle("dark");
+        appState.theme = document.documentElement.classList.contains("dark") ? "dark" : "light";
+        saveState();
+        syncIcons();
+      });
+    }
+
+    function bindEvents() {
+      document.querySelectorAll(".nav-btn").forEach((btn) => {
+        btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+      });
+
+      document.querySelectorAll(".goto-btn").forEach((btn) => {
+        btn.addEventListener("click", () => switchTab(btn.dataset.goto));
+      });
+
+      document.getElementById("cloze-check-btn")?.addEventListener("click", checkActiveCloze);
+      document.getElementById("cloze-reset-btn")?.addEventListener("click", renderActiveCloze);
+      document.getElementById("cloze-ai-generate")?.addEventListener("click", generateAiOpenCloze);
+
+      document.getElementById("pv-search")?.addEventListener("input", renderPhrasalVerbs);
+      document.getElementById("pv-category")?.addEventListener("change", renderPhrasalVerbs);
+      document.getElementById("pv-new-drill")?.addEventListener("click", renderPvDrill);
+
+      document.getElementById("idiom-search")?.addEventListener("input", renderIdioms);
+      document.getElementById("kwt-ai-generate")?.addEventListener("click", generateAiKwt);
+
+      document.getElementById("writing-task-select")?.addEventListener("change", () => {
+        syncWritingPrompt();
+        document.getElementById("writing-feedback-box")?.classList.add("hidden");
+      });
+      document.getElementById("writing-textarea")?.addEventListener("input", updateWordCount);
+      document.getElementById("writing-sample-btn")?.addEventListener("click", () => {
+        const sel = document.getElementById("writing-task-select")?.value || "essay";
+        const ta = document.getElementById("writing-textarea");
+        if (ta && WRITING_SAMPLES[sel]) {
+          ta.value = WRITING_SAMPLES[sel];
+          updateWordCount();
+          showToast("Đã chèn bài mẫu Band C1 để bạn tham khảo cấu trúc.", "info");
+        }
+      });
+      document.getElementById("writing-grade-btn")?.addEventListener("click", gradeWritingWithAi);
+
+      document.getElementById("chat-form")?.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const input = document.getElementById("chat-input");
+        if (!input) return;
+        const msg = input.value.trim();
+        if (!msg) return;
+
+        input.value = "";
+        appendChatMessage("user", msg);
+        appendChatMessage("ai", "Đang suy nghĩ...");
+        const box = document.getElementById("chat-messages");
+        const thinkingBubble = box?.lastElementChild;
+
+        try {
+          const reply = await callGeminiText(
+            msg,
+            "You are a concise, helpful Vietnamese-English tutor helping a student achieve Cambridge FCE Grade A (C1). Explain clearly in Vietnamese with English examples."
+          );
+          if (thinkingBubble) thinkingBubble.textContent = reply;
+        } catch (err) {
+          if (thinkingBubble) {
+            thinkingBubble.textContent =
+              "Xin lỗi, hiện kết nối gia sư AI bị gián đoạn. Bạn có thể thử gửi lại câu hỏi sau ít giây.";
+          }
+        }
+      });
+    }
+
+    // --- Lưu trữ dữ liệu ---
+    function esc(t) {
+      return String(t).replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+
+    function renderStorage() {
+      document.getElementById("storage-info").textContent =
+        `XP: ${appState.xp} · Đã xong: ${appState.completedIds.length} · Từ đã lưu: ${appState.words.length}`;
+      const list = document.getElementById("word-list");
+      list.textContent = appState.words.length ? "" : "Chưa có từ nào. Hãy thêm từ đầu tiên.";
+      appState.words.forEach((w, i) => {
+        const li = document.createElement("li");
+        li.className = "flex justify-between gap-3 p-3 rounded-xl border border-slate-800";
+        const text = document.createElement("span");
+        text.textContent = `${w.en}: ${w.vi}`;
+        const del = document.createElement("button");
+        del.textContent = "Xóa";
+        del.className = "text-rose-400";
+        del.onclick = () => { appState.words.splice(i, 1); saveState(); renderStorage(); };
+        li.append(text, del);
+        list.appendChild(li);
+      });
+    }
+
+    // Nhớ bài đang làm: bài viết, ô điền Part 2 và Part 4
+    function restoreInputs() {
+      document.querySelectorAll("#cloze-text-container .cloze-input").forEach((el) => {
+        el.value = appState.inputs[`${activeClozeId}:${el.dataset.gap}`] || "";
+      });
+      document.querySelectorAll(".kwt-input").forEach((el) => {
+        el.value = appState.inputs[el.dataset.kwtId] || "";
+      });
+      const task = document.getElementById("writing-task-select").value;
+      document.getElementById("writing-textarea").value = appState.drafts[task] || "";
+      updateWordCount();
+    }
+
+    function saveDraft() {
+      const task = document.getElementById("writing-task-select").value;
+      appState.drafts[task] = document.getElementById("writing-textarea").value;
+      saveState();
+    }
+
+    function initStorage() {
+      OPEN_CLOZE_PASSAGES.push(...appState.aiCloze);
+      KWT_EXERCISES.push(...appState.aiKwt);
+      document.addEventListener("input", (e) => {
+        const el = e.target;
+        if (el.classList.contains("cloze-input")) appState.inputs[`${activeClozeId}:${el.dataset.gap}`] = el.value;
+        else if (el.classList.contains("kwt-input")) appState.inputs[el.dataset.kwtId] = el.value;
+        else if (el.id === "writing-textarea") return saveDraft();
+        else return;
+        saveState();
+      });
+      document.getElementById("writing-sample-btn").addEventListener("click", (e) => {
+        const ta = document.getElementById("writing-textarea");
+        const task = document.getElementById("writing-task-select").value;
+        const mine = appState.drafts[task];
+        if (mine && mine !== WRITING_SAMPLES[task] && !e.currentTarget.dataset.ok) {
+          e.stopImmediatePropagation();
+          e.currentTarget.dataset.ok = "1";
+          showToast("Bài mẫu sẽ thay bài bạn đang viết. Bấm lần nữa để đồng ý.", "warn");
+          return;
+        }
+        delete e.currentTarget.dataset.ok;
+        setTimeout(saveDraft);
+      }, true);
+      document.getElementById("writing-task-select").addEventListener("change", () => setTimeout(restoreInputs));
+      document.getElementById("cloze-passage-tabs").addEventListener("click", () => restoreInputs());
+      document.getElementById("cloze-reset-btn").addEventListener("click", () => {
+        Object.keys(appState.inputs).filter((k) => k.startsWith(`${activeClozeId}:`)).forEach((k) => delete appState.inputs[k]);
+        saveState();
+      });
+      document.querySelector('[data-tab="storage"]').addEventListener("click", renderStorage);
+      document.getElementById("word-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        appState.words.unshift({ en: document.getElementById("word-en").value.trim(), vi: document.getElementById("word-vi").value.trim() });
+        e.target.reset();
+        saveState();
+        renderStorage();
+      });
+      document.getElementById("data-export").addEventListener("click", () => {
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(new Blob([JSON.stringify(appState, null, 2)], { type: "application/json" }));
+        a.download = "fce-backup.json";
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      });
+      document.getElementById("data-import").addEventListener("change", async (e) => {
+        try {
+          const data = JSON.parse(await e.target.files[0].text());
+          if (!Array.isArray(data.completedIds)) throw new Error("Sai file");
+          if (!confirm("Thay dữ liệu hiện tại bằng file này?")) return;
+          // Chặn mã HTML lạ trong file nhập vào
+          const next = cleanState(data);
+          next.aiCloze = JSON.parse(esc(JSON.stringify(next.aiCloze)));
+          next.aiKwt = JSON.parse(esc(JSON.stringify(next.aiKwt)));
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+          location.reload();
+        } catch (err) {
+          showToast("File sao lưu không hợp lệ.", "warn");
+        } finally {
+          e.target.value = "";
+        }
+      });
+      document.getElementById("data-reset").addEventListener("click", () => {
+        if (!confirm("Xóa toàn bộ tiến độ, bài viết và sổ từ?")) return;
+        localStorage.removeItem(STORAGE_KEY);
+        location.reload();
+      });
+      document.getElementById("api-key").value = localStorage.getItem("fce_gemini_key") || "";
+      document.getElementById("api-save").addEventListener("click", () => {
+        localStorage.setItem("fce_gemini_key", document.getElementById("api-key").value.trim());
+        showToast("Đã lưu khóa.", "success");
+      });
+    }
+
+    // Initialize application
+    window.addEventListener("DOMContentLoaded", () => {
+      initStorage();
+      initThemeToggle();
+      bindEvents();
+      updateHeaderStats();
+      renderChecklist();
+      renderClozeTabs();
+      renderActiveCloze();
+      renderPhrasalVerbs();
+      renderPvDrill();
+      renderIdioms();
+      renderGrammarCheatSheet();
+      renderKwtList();
+      syncWritingPrompt();
+      restoreInputs();
+      renderStorage();
+    });
+  </script>
+</body>
